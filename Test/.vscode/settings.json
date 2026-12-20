@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "e:\\College\\SEMESTER 3\\Algodat\\AlgodatLibrary\\AlgodatLib.jar"
+    ]
+}
